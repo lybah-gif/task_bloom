@@ -1,5 +1,3 @@
-
-@"
 # Task Bloom 🌸
 
 A beautiful Flutter task management application with Firebase authentication.
