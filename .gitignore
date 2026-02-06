@@ -1,0 +1,46 @@
+﻿# Flutter/Dart
+.dart_tool/
+.packages
+.pub-cache/
+.pub/
+build/
+.flutter-plugins
+.flutter-plugins-dependencies
+.fvm/
+.history/
+
+# Android
+android/app/build/
+android/build/
+android/local.properties
+android/key.properties
+**/*.keystore
+**/*.jks
+android/app/google-services.json
+
+# iOS
+ios/Flutter/Flutter.podspec
+ios/Flutter/Generated.xcconfig
+ios/Pods/
+ios/.symlinks/
+ios/build/
+ios/Runner/GoogleService-Info.plist
+
+# Environment & Secrets
+.env
+.env.*
+secrets.json
+config.json
+api_keys.json
+
+# IDEs
+.idea/
+.vscode/
+*.iml
+
+# OS Files
+.DS_Store
+Thumbs.db
+
+# Test Coverage
+coverage/
